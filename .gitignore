@@ -1,0 +1,38 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== 运行时产物 =====
+backend/downloads/
+*.part
+*.ytdl
+*.tmp
+
+# ===== Cookie / 密钥（切勿提交） =====
+cookies.txt
+backend/cookies.txt
+.env
+.env.*
+!.env.example
+
+# ===== 前端 =====
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 系统 / 编辑器 =====
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

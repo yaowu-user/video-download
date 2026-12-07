@@ -1,0 +1,18 @@
+# ===== 核心依赖 =====
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+yt-dlp>=2024.10.7
+python-multipart==0.0.9
+requests>=2.31.0
+
+# ===== 推荐：自动读取浏览器 Cookie（B站 / 抖音等需要登录态的平台） =====
+browser-cookie3>=0.19.0
+
+# ===== 推荐：系统未安装 FFmpeg 时自动提供可执行文件 =====
+imageio-ffmpeg>=0.5.1
+
+# ===== 可选：抖音零 Cookie 兜底解析（体积较大，按需安装） =====
+# selenium>=4.0
+# webdriver-manager>=4.0
+# undetected-chromedriver>=3.5
+# playwright>=1.40
